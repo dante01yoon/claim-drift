@@ -1,0 +1,138 @@
+[
+ {
+  "id": "c1",
+  "verdict": "current",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Free Try Claude $0 Free for everyone Try Claude Limited usage every 5 hours and every week * Chat on web, desktop, and mobile Search the web, create files, and run code Memory across conversations Connect your apps and tools Create Artifacts Claude Design, Slides, Docs, Sheets and Whiteboards Pro For everyday work $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, paid with usage credits New Hand off and schedule tasks Claude Data Claude Code",
+  "note": "Free remains $0 with usage limits, and Claude Code is listed as an additional Pro feature.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c2",
+  "verdict": "current",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Pro For everyday work $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
+  "note": "Both advertised monthly rates remain accurate.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c3",
+  "verdict": "outdated",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Pro For everyday work $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, paid with usage credits New Hand off and schedule tasks Claude Data Claude Code Claude Duet § Claude Science Projects More Claude models",
+  "note": "Full model access overstates what Pro includes because Fable requires usage credits.",
+  "suggested_edit": "Pro includes Claude Code, access to more Claude models and higher five-hour and weekly usage limits than Free, with Fable available through usage credits."
+ },
+ {
+  "id": "c4",
+  "verdict": "current",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Max For all-day work $100 Per month Try Claude Everything in Pro, plus: 5x Pro usage every 5 hours and every week*",
+  "note": "Max retains its $100 monthly price and fivefold Pro usage allowance.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c5",
+  "verdict": "outdated",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Max For all-day work $100 Per month Try Claude Everything in Pro, plus: 5x Pro usage every 5 hours and every week* Fable included, up to half your weekly limit New $100 a month in API credits to build on the Claude Platform † New Early access to advanced Claude features Priority access at high traffic times Ultra For your longest tasks $200 Per month Try Claude Everything in Max, plus: No 5-hour limit ‡ 10x Pro usage every week*",
+  "note": "The current $200 tier is Ultra with 10x weekly Pro usage, while Max offers 5x usage.",
+  "suggested_edit": "Claude Ultra costs $200 per month and provides 10 times the weekly usage of Pro."
+ },
+ {
+  "id": "c6",
+  "verdict": "current",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Max For all-day work $100 Per month Try Claude Everything in Pro, plus: 5x Pro usage every 5 hours and every week* Fable included, up to half your weekly limit New $100 a month in API credits to build on the Claude Platform † New Early access to advanced Claude features Priority access at high traffic times",
+  "note": "Anthropic explicitly includes priority access during high traffic for Max subscribers.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c7",
+  "verdict": "not_found",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "",
+  "note": "The $20 rate applies to annual billing and admin controls are documented, but the supplied sources do not establish the complete shared-workspace and priority-support claim.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c8",
+  "verdict": "not_found",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "",
+  "note": "The sources confirm the $100 annual-billing rate, 5x Standard usage and Team analytics, but do not establish what advanced administration Premium includes.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c9",
+  "verdict": "current",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Enterprise For large businesses operating at scale Get Enterprise plan Chat about your plan Seat price + usage at API rates US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+  "note": "The stated pricing structure remains accurate, with annual billing and a 20-seat minimum.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c10",
+  "verdict": "not_found",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "",
+  "note": "The sources establish SSO, SCIM and audit logs but do not establish the complete claim about SAML, SLAs and custom contracts for the Enterprise subscription.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c11",
+  "verdict": "outdated",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Security and administration Features Team Enterprise (self-serve) Enterprise (sales-assisted) Single sign-on (SSO) Yes Yes Yes",
+  "note": "The comparison explicitly confirms SSO for Team and both Enterprise options.",
+  "suggested_edit": "Claude Team and Enterprise both support single sign-on (SSO)."
+ },
+ {
+  "id": "c12",
+  "verdict": "outdated",
+  "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+  "evidence": "| [Claude Opus 4.6](https://platform.claude.com/docs/en/models/opus-4-6/overview) | 1M tokens | 128K tokens | $5 / MTok | $25 / MTok |",
+  "note": "The quoted Opus 4.6 prices remain correct, but its context window is now 1M tokens.",
+  "suggested_edit": "Opus 4.6 costs $5 per million input tokens and $25 per million output tokens, with a 1M-token context window."
+ },
+ {
+  "id": "c13",
+  "verdict": "outdated",
+  "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+  "evidence": "| [Claude Sonnet 4.6](https://platform.claude.com/docs/en/models/sonnet-4-6/overview) | 1M tokens | 128K tokens | $3 / MTok | $15 / MTok |",
+  "note": "The quoted Sonnet 4.6 prices remain correct, but its context window is now 1M tokens.",
+  "suggested_edit": "Sonnet 4.6 costs $3 per million input tokens and $15 per million output tokens, with a 1M-token context window."
+ },
+ {
+  "id": "c14",
+  "verdict": "superseded",
+  "source_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+  "evidence": "| Claude Haiku 5.5 (for prompts up to 100,000 tokens) | $0.10 / MTok | $0.125 / MTok | $0.20 / MTok | $0.01 / MTok | $0.50 / MTok | | Claude Haiku 5.5 (for prompts over 100,000 tokens) | $0.50 / MTok | $0.625 / MTok | $1 / MTok | $0.05 / MTok | $2.50 / MTok | | Claude Haiku 4.5 | $1 / MTok | $1.25 / MTok | $2 / MTok | $0.10 / MTok | $5 / MTok |",
+  "note": "Haiku 4.5 retains its quoted specifications, but Haiku 5.5 is the newer model with lower, prompt-length-dependent prices.",
+  "suggested_edit": "Haiku 5.5 costs $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 100,000 tokens, rising to $0.50 and $2.50 respectively for longer prompts."
+ },
+ {
+  "id": "c15",
+  "verdict": "outdated",
+  "source_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+  "evidence": "| Cache read (hit) | 0.025x to 0.1x base input price | Same duration as the preceding write | What a cache hit costs depends on the model: | Model | Cache hit multiplier | Cache hit price per million tokens | | ----- | ----- | ----- | | Claude Fable 5.2 and Claude Mythos 5.2 | 0.025x | $0.20 USD | | Claude Fable 5.1 and Claude Mythos 5.1 | 0.025x | $0.25 USD | | Claude Opus 5.6 and Claude Opus 5.5 | 0.05x | $0.20 USD | | Claude Sonnet 5.6 and Claude Sonnet 5.5 | 0.05x | $0.10 USD | | All other models | 0.1x |",
+  "note": "The 90% discount still applies to some models, while others receive 95% or 97.5% discounts.",
+  "suggested_edit": "API prompt cache reads cost 90% to 97.5% less than uncached input tokens, depending on the model."
+ },
+ {
+  "id": "c16",
+  "verdict": "not_found",
+  "source_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+  "evidence": "",
+  "note": "The supplied pricing documentation describes cache reuse and links to setup instructions without specifying whether repeated context alone activates caching.",
+  "suggested_edit": ""
+ },
+ {
+  "id": "c17",
+  "verdict": "outdated",
+  "source_url": "https://claude.com/pricing",
+  "evidence": "Features Free Pro Max Ultra Chat on web, iOS, Android and Desktop Yes Yes Yes Yes Hand off and schedule tasks No Yes Yes Yes Create Artifacts More information Yes Yes Yes Yes Claude Data No Yes Yes Yes Claude Design Yes Yes Yes Yes Claude Docs Yes Yes Yes Yes Claude Motion More information No No No No Claude Sheets Yes Yes Yes Yes Claude Slides Yes Yes Yes Yes Claude Whiteboards Yes Yes Yes Yes Claude 3D Builds (beta) No Yes Yes Yes Claude Code No Yes Yes Yes",
+  "note": "The unrestricted wording overlooks the Free plan, which excludes Claude Code.",
+  "suggested_edit": "Claude Code is included with Pro, Max and Ultra, but the Free plan excludes it."
+ }
+]
