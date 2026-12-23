@@ -1,87 +1,102 @@
 [
  {
   "id": "c1",
-  "claim": "Anthropic's Free plan costs $0 and offers limited, rate-limited basic access without Claude Code agent features.",
+  "claim": "Claude's Free plan costs $0, has limited, rate-limited basic access, and includes no Claude Code agent features.",
   "quote": "Free $0 Limited Basic access, rate-limited, no Claude Code agent features"
  },
  {
   "id": "c2",
-  "claim": "Claude Pro costs $17 per month billed annually or $20 per month billed monthly.",
+  "claim": "The Claude Pro plan costs $17 per month billed annually or $20 per month billed monthly.",
   "quote": "Pro $17/mo (annual) · $20/mo (monthly)"
  },
  {
   "id": "c3",
-  "claim": "The Claude Pro plan includes full model access, Claude Code and standard rate limits.",
-  "quote": "Standard Full model access, Claude Code, standard rate limits"
- },
- {
-  "id": "c4",
-  "claim": "The Claude Max 5x plan costs $100 per month and provides 5 times the usage of Pro.",
+  "claim": "The Claude Max 5x plan costs $100 per month and provides 5 times Pro's usage.",
   "quote": "Max 5x $100/mo 5x Pro"
  },
  {
-  "id": "c5",
-  "claim": "The Claude Max 20x plan costs $200 per month and provides 20 times the usage of Pro.",
+  "id": "c4",
+  "claim": "The Claude Max 20x plan costs $200 per month and provides 20 times Pro's usage.",
   "quote": "Max 20x $200/mo 20x Pro"
  },
  {
+  "id": "c5",
+  "claim": "The Claude Team Standard plan costs $20 per seat per month.",
+  "quote": "Team (Standard) $20/seat/mo"
+ },
+ {
   "id": "c6",
-  "claim": "Claude Max subscribers get priority access during high-demand periods.",
-  "quote": "Max subscribers also get priority access during high-demand periods"
+  "claim": "The Claude Team Premium plan costs $100 per seat per month and gives 5x usage per seat.",
+  "quote": "Team (Premium) $100/seat/mo 5x usage per seat"
  },
  {
   "id": "c7",
-  "claim": "The Team Standard plan costs $20 per seat per month and includes a shared workspace, admin controls and priority support.",
-  "quote": "Team (Standard) $20/seat/mo Shared workspace, admin controls, priority support"
- },
- {
-  "id": "c8",
-  "claim": "The Team Premium plan costs $100 per seat per month and includes 5x usage per seat, advanced admin and usage analytics.",
-  "quote": "Team (Premium) $100/seat/mo 5x usage per seat, advanced admin, usage analytics"
- },
- {
-  "id": "c9",
-  "claim": "The Enterprise plan costs $20 per seat plus usage billed at API rates.",
+  "claim": "Claude Enterprise costs $20 per seat plus usage billed at API rates.",
   "quote": "Enterprise $20/seat + usage at API rates"
  },
  {
-  "id": "c10",
-  "claim": "The Enterprise plan includes SSO/SAML, SCIM, audit logs, SLAs and custom contracts.",
-  "quote": "SSO/SAML, SCIM, audit logs, SLAs, custom contracts"
- },
- {
-  "id": "c11",
-  "claim": "Enterprise is the only Claude tier that supports single sign-on.",
-  "quote": "If your security team mandates single sign-on, Enterprise is the only tier that supports it."
- },
- {
-  "id": "c12",
-  "claim": "Opus 4.6 API pricing is $5 per million input tokens and $25 per million output tokens, with a 200K-token context window.",
+  "id": "c8",
+  "claim": "Claude Opus 4.6 API pricing is $5 per million input tokens and $25 per million output tokens, with a 200K token context window.",
   "quote": "Opus 4.6 $5 $25 200K tokens"
  },
  {
-  "id": "c13",
-  "claim": "Sonnet 4.6 API pricing is $3 per million input tokens and $15 per million output tokens, with a 200K-token context window.",
+  "id": "c9",
+  "claim": "Claude Sonnet 4.6 API pricing is $3 per million input tokens and $15 per million output tokens, with a 200K token context window.",
   "quote": "Sonnet 4.6 $3 $15 200K tokens"
  },
  {
-  "id": "c14",
-  "claim": "Haiku 4.5 API pricing is $1 per million input tokens and $5 per million output tokens, with a 200K-token context window.",
+  "id": "c10",
+  "claim": "Claude Haiku 4.5 API pricing is $1 per million input tokens and $5 per million output tokens, with a 200K token context window.",
   "quote": "Haiku 4.5 $1 $5 200K tokens"
  },
  {
-  "id": "c15",
-  "claim": "With Anthropic's API prompt caching, cached input tokens cost 90% less than uncached input tokens.",
+  "id": "c11",
+  "claim": "Anthropic's prompt caching makes cached input tokens cost 90% less than uncached input tokens for API users.",
   "quote": "Anthropic offers prompt caching for API users — cached input tokens cost 90% less than uncached."
  },
  {
-  "id": "c16",
-  "claim": "Prompt caching on the API activates automatically for repeated context, with no configuration needed.",
+  "id": "c12",
+  "claim": "Prompt caching activates automatically for repeated context, with no configuration needed.",
   "quote": "The caching kicks in automatically for repeated context windows, so there's no configuration needed."
  },
  {
-  "id": "c17",
+  "id": "c13",
+  "claim": "Enterprise is the only Claude tier that supports SSO/SAML single sign-on.",
+  "quote": "If your security team mandates single sign-on, Enterprise is the only tier that supports it."
+ },
+ {
+  "id": "c14",
+  "claim": "Claude Enterprise includes SSO/SAML, SCIM, audit logs, SLAs, and custom contracts.",
+  "quote": "SSO/SAML, SCIM, audit logs, SLAs, custom contracts"
+ },
+ {
+  "id": "c15",
+  "claim": "The Team Standard plan gives each developer Pro-equivalent access with centralized billing and admin controls.",
+  "quote": "The Team Standard plan ($20/seat/month) gives each developer Pro-equivalent access with centralized billing and admin controls."
+ },
+ {
+  "id": "c16",
   "claim": "Claude Code is included with any Claude subscription.",
   "quote": "Claude Code is included with any Claude subscription."
+ },
+ {
+  "id": "c17",
+  "claim": "Max subscribers get priority access during high-demand periods.",
+  "quote": "Max subscribers also get priority access during high-demand periods"
+ },
+ {
+  "id": "c18",
+  "claim": "The Pro plan's standard limits accommodate roughly 60K-100K tokens per day of interactive use before rate limiting becomes disruptive.",
+  "quote": "The Pro plan's standard usage limits accommodate roughly 60K-100K tokens per day of interactive use before rate limiting becomes disruptive."
+ },
+ {
+  "id": "c19",
+  "claim": "Max 20x allows roughly 1.2M-2M tokens per day before rate limits.",
+  "quote": "Max 20x allows roughly 1.2M-2M tokens per day before rate limits."
+ },
+ {
+  "id": "c20",
+  "claim": "Max 5x allows roughly 300K-500K tokens per day.",
+  "quote": "Max 5x allows roughly 300K-500K tokens per day."
  }
 ]

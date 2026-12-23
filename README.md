@@ -39,8 +39,13 @@ The [first run](first-run/) looked perfect: 19 claims, 0 rejected. Reading it by
 It called "cached input costs 90% less" outdated, although that is still true for the models the article covers.
 Every quote was real. The gate checked that evidence existed, not that it proved the verdict.
 
-I added the challenge step. On the [second run](run/) it objected to 5 of 17 verdicts. Codex's second answer settled 2, and 3 went to a human,
-including the caching one.
+I added the challenge step and ran it twice more.
+
+| Run | Claims | Challenged | Settled by Codex's second answer | Sent to a human | Caching claim |
+| --- | --- | --- | --- | --- | --- |
+| [First](first-run/), no challenger | 19 | n/a | n/a | 0 | wrong: outdated |
+| [Second](second-run/) | 17 | 5 | 2 | 3 | sent to a human |
+| [Third](run/), current | 20 | 3 | 2 | 1 | corrected: superseded |
 
 ## Run it
 
@@ -54,5 +59,6 @@ python3 pipeline.py
 ## Limits
 
 - One article, Anthropic facts only. Cursor and Copilot prices in the article are not checked.
-- Extraction varies between runs (19 claims, then 17), so a claim can be missed.
+- Extraction varies between runs (19, 17, then 20 claims), so a claim can be missed.
+- `run/0-sources.json` records when the pages were fetched and a hash of the text the agents saw. It shows whether a source changed, not what changed.
 - The challenger is a model too. "Current" means it survived two agents, not that it is certain.

@@ -3,8 +3,8 @@
 fetch -> extract (Claude) -> quote gate -> verify (Codex) -> evidence gate -> challenge (Claude) -> report
 Rejected verdicts go back to Codex once with the objection. What still fails goes to a human.
 """
-import html, json, re, subprocess, sys, tempfile, urllib.request
-from datetime import date
+import hashlib, html, json, re, subprocess, sys, tempfile, urllib.request
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 ARTICLE = "https://ctaio.dev/en/labs/claude-code-pricing/"
@@ -155,6 +155,9 @@ def main():
     OUT.mkdir(exist_ok=True)
     save = lambda name, data: (OUT / name).write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     article, sources = fetch(ARTICLE), {u: fetch(u) for u in SOURCES}
+    save("0-sources.json", {
+        "retrieved_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "sha256_of_extracted_text": {u: hashlib.sha256(t.encode()).hexdigest() for u, t in {ARTICLE: article, **sources}.items()}})
 
     raw = claude("""Extract up to 20 checkable facts about Anthropic's own plans, prices, models, context windows and limits from the article.
 Skip the author's personal usage, spending, opinions and estimates, and skip other vendors. No duplicates.

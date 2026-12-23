@@ -1,0 +1,10 @@
+{
+ "evidence_gate": {},
+ "challenger": {
+  "c3": "The only contradiction shown is that Fable, a newer model the article does not name, needs usage credits, and nothing shows Pro lost access to the named models, so this is superseded rather than outdated.",
+  "c9": "The evidence shows the $20 seat price is per month plus tax, billed annually with a 20-seat minimum, and the claim omits these conditions, which materially change what a reader pays.",
+  "c14": "The evidence shows Haiku 4.5's token prices but says nothing about its 200K-token context window, so only part of the claim is proven.",
+  "c15": "The models the article names fall under \"All other models\" at 0.1x, so the 90% discount is still true for them and the verdict should be superseded rather than outdated.",
+  "c17": "The verdict rests on counting the $0 Free plan as a \"subscription\", while the table shows Claude Code is still included in every paid plan listed (Pro, Max and Ultra), so the claim is not contradicted."
+ }
+}

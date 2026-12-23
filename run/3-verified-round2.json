@@ -1,42 +1,26 @@
 [
  {
-  "id": "c3",
-  "verdict": "outdated",
-  "source_url": "https://claude.com/pricing",
-  "evidence": "Pro For everyday work $17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, paid with usage credits New Hand off and schedule tasks Claude Data Claude Code Claude Duet § Claude Science Projects More Claude models",
-  "note": "The claim promises full model access on Pro without limiting it to earlier models, whereas Fable requires separate usage credits.",
-  "suggested_edit": "Claude Pro includes Claude Code, access to more models than Free, and five-hour and weekly usage limits, with Fable available through usage credits."
- },
- {
-  "id": "c9",
+  "id": "c7",
   "verdict": "current",
   "source_url": "https://claude.com/pricing",
   "evidence": "Enterprise For large businesses operating at scale Get Enterprise plan Chat about your plan Seat price + usage at API rates US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.",
-  "note": "The stated seat price and API usage rates remain correct, although the article omits the monthly basis, tax, annual billing and 20-seat minimum.",
+  "note": "The quoted rate remains correct, but the article omits annual billing, the 20-seat minimum and applicable tax.",
   "suggested_edit": ""
  },
  {
-  "id": "c14",
+  "id": "c10",
   "verdict": "current",
   "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
   "evidence": "| [Claude Haiku 4.5](https://platform.claude.com/docs/en/models/haiku-4-5/overview) | 200K tokens | 64K tokens | $1 / MTok | $5 / MTok | * **MTok:** Million tokens. $5 / MTok is $5 for every million tokens.",
-  "note": "The model overview confirms both token prices and the 200K-token context window for Haiku 4.5 itself.",
+  "note": "The model overview confirms both quoted token prices and the 200K-token context window for Haiku 4.5.",
   "suggested_edit": ""
  },
  {
-  "id": "c15",
-  "verdict": "outdated",
+  "id": "c11",
+  "verdict": "superseded",
   "source_url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
   "evidence": "*<sup>1 Cache hits and refreshes on Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, and Claude Mythos 5.1 are priced at 0.025x the base input price.</sup>* *<sup>2 Cache hits and refreshes on Claude Opus 5.6, Claude Opus 5.5, Claude Sonnet 5.6, and Claude Sonnet 5.5 are priced at 0.05x the base input price.</sup>* *<sup>All other models use the standard 0.1x multiplier.</sup>*",
-  "note": "The 90% discount remains valid for other models, but the claim applies to API caching generally and newer models receive larger discounts.",
-  "suggested_edit": "Anthropic's API prompt cache reads cost 90%, 95% or 97.5% less than uncached input, depending on the model."
- },
- {
-  "id": "c17",
-  "verdict": "current",
-  "source_url": "https://claude.com/pricing",
-  "evidence": "Is Claude Code included in my plan? Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool.",
-  "note": "Anthropic explicitly confirms that every paid subscription includes Claude Code, and the Free plan does not contradict that statement.",
-  "suggested_edit": ""
+  "note": "The 90% discount still applies to Claude 4.6 and Haiku 4.5, while newer models offer larger discounts.",
+  "suggested_edit": "Prompt cache reads cost 90% less than standard input on most models, 95% less on Opus and Sonnet 5.5 and 5.6, and 97.5% less on Fable and Mythos 5.1 and 5.2."
  }
 ]
