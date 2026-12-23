@@ -4,6 +4,25 @@ Finds vendor facts in a published ctaio.dev article that the vendor's own docs n
 Target: [the Claude Code pricing article](https://ctaio.dev/en/labs/claude-code-pricing/), published April 3, 2026.
 Output: [REPORT.md](REPORT.md). It never edits the article. An editor decides.
 
+```mermaid
+flowchart TD
+  A["Article + 3 official pages"] --> B["Claude Code: extract claims"]
+  B --> C{"Python: is the quote<br/>in the article?"}
+  C -- no --> X["Dropped, saved to run/"]
+  C -- yes --> D["Codex: judge each claim"]
+  D --> E{"Python: is the evidence<br/>in the cited source?"}
+  E -- yes --> F{"Claude Code: does the<br/>evidence prove the verdict?"}
+  E -- "no, first time" --> D
+  F -- "no, first time" --> D
+  E -- "no, second time" --> H["Needs a human"]
+  F -- "no, second time" --> H
+  F -- yes --> R["REPORT.md"]
+  H --> R
+  R --> P["Editor accepts or rejects"]
+```
+
+Verdicts of "not found" carry no evidence, so they skip both evidence checks.
+
 | Step | Runs on | Passes on |
 | --- | --- | --- |
 | Fetch article and 3 official Anthropic pages | Python | plain text |
